@@ -17,3 +17,5 @@ acoes/_pycache_/
 
 # Ignora tudo dentro de App_site
 finance/App_site/*
+docker/.env
+docker/logs/inference.log
